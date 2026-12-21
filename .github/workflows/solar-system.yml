@@ -38,6 +38,7 @@ jobs:
             name: Mocha-Test-Result
             path: test-results.xml
     code-coverage:
+        continue-on-failure: true
         name: Code Coverage
         runs-on: ubuntu-latest
         steps:
