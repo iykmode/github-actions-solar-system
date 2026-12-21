@@ -37,8 +37,8 @@ jobs:
           with:
             name: Mocha-Test-Result
             path: test-results.xml
-    code-coverage:
-        continue-on-error: true
+
+    code-coverage:  
         name: Code Coverage
         runs-on: ubuntu-latest
         steps:
@@ -54,6 +54,7 @@ jobs:
             run: npm install
 
           - name: Run Code Coverage
+            continue-on-error: true
             run: npm run coverage
 
           - name: Upload Coverage Result
