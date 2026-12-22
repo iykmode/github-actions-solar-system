@@ -81,7 +81,6 @@
       runs-on: ubuntu-latest
       environment:
         name: development
-        url: <PLACEHOLDER>
       steps:
         - name: Install k8s Cluster
           uses: helm/kind-action@v1
